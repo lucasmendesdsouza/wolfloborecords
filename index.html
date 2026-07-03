@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wolf Lobo Records</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-logo">
+    <img src="logo.png" alt="Wolf Lobo Records">
+    WOLF LOBO RECORDS
+  </div>
+  <div class="nav-links">
+    <a href="#roster">Artistas</a>
+    <a href="#releases">Lançamentos</a>
+    <a href="#manifesto">Sobre</a>
+    <a href="contato.html">Contato</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid"></div>
+  <span class="hero-eyebrow mono">Gravadora Independente — Est. 2024</span>
+  <div class="hero-logo-wrap">
+    <img src="logo.png" alt="Logo Wolf Lobo Records">
+  </div>
+  <h1>WOLF<br>LOBO <span>RECORDS</span></h1>
+  <p class="hero-sub">A matilha que ouve antes de todo mundo. Lançamos o som que ainda não tem nome — rap, trap e eletrônica feitos para correr na noite.</p>
+  <div class="hero-actions">
+    <button class="btn btn-fill" onclick="document.getElementById('releases').scrollIntoView({behavior:'smooth'})">Ouvir lançamentos</button>
+    <button class="btn btn-line" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">Enviar demo</button>
+  </div>
+  <div class="scroll-cue">
+    <span>ROLE</span>
+    <div class="line"></div>
+  </div>
+</header>
+
+<section class="roster" id="roster">
+  <div class="section-head reveal">
+    <div>
+      <span class="section-tag mono">A Matilha</span>
+      <h2 class="section-title">Artistas</h2>
+    </div>
+    <span class="section-count mono">06 NO ROSTER</span>
+  </div>
+
+  <div class="roster-grid reveal">
+    <div class="artist-card has-photo">
+      <img class="artist-photo" src="mc-fabinho.png" alt="MC Fabinho">
+      <span class="artist-genre">Trap / Drill</span>
+      <h3 class="artist-name">MC Fabinho</h3>
+      <div class="artist-meta">
+        <span>SP, BR</span>
+        <span class="play">▸</span>
+      </div>
+    </div>
+    <div class="artist-card">
+      <span class="artist-genre">Rap Boom Bap</span>
+      <h3 class="artist-name">Garra Preta</h3>
+      <div class="artist-meta">
+        <span>RJ, BR</span>
+        <span class="play">▸</span>
+      </div>
+    </div>
+    <div class="artist-card">
+      <span class="artist-genre">Eletrônica</span>
+      <h3 class="artist-name">Uivo Sintético</h3>
+      <div class="artist-meta">
+        <span>BH, BR</span>
+        <span class="play">▸</span>
+      </div>
+    </div>
+    <div class="artist-card">
+      <span class="artist-genre">R&B Alternativo</span>
+      <h3 class="artist-name">Presa Doce</h3>
+      <div class="artist-meta">
+        <span>SP, BR</span>
+        <span class="play">▸</span>
+      </div>
+    </div>
+    <div class="artist-card">
+      <span class="artist-genre">Trap Melódico</span>
+      <h3 class="artist-name">Manada</h3>
+      <div class="artist-meta">
+        <span>CTBA, BR</span>
+        <span class="play">▸</span>
+      </div>
+    </div>
+    <div class="artist-card">
+      <span class="artist-genre">Drill / Bass</span>
+      <h3 class="artist-name">Lua de Ferro</h3>
+      <div class="artist-meta">
+        <span>POA, BR</span>
+        <span class="play">▸</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="releases" id="releases">
+  <div class="section-head reveal">
+    <div>
+      <span class="section-tag mono">Catálogo</span>
+      <h2 class="section-title">Lançamentos</h2>
+    </div>
+    <span class="section-count mono">ÚLTIMOS 6</span>
+  </div>
+
+  <div class="release-list reveal">
+    <div class="release-row">
+      <span class="release-num">01</span>
+      <div class="release-info">
+        <div class="r-title">Faro Noturno</div>
+        <div class="r-artist">MC Fabinho</div>
+      </div>
+      <span class="release-type">Single</span>
+      <span class="release-year">2026</span>
+    </div>
+    <div class="release-row">
+      <span class="release-num">02</span>
+      <div class="release-info">
+        <div class="r-title">Território</div>
+        <div class="r-artist">Garra Preta</div>
+      </div>
+      <span class="release-type">EP</span>
+      <span class="release-year">2026</span>
+    </div>
+    <div class="release-row">
+      <span class="release-num">03</span>
+      <div class="release-info">
+        <div class="r-title">Frequência Animal</div>
+        <div class="r-artist">Uivo Sintético</div>
+      </div>
+      <span class="release-type">Álbum</span>
+      <span class="release-year">2025</span>
+    </div>
+    <div class="release-row">
+      <span class="release-num">04</span>
+      <div class="release-info">
+        <div class="r-title">Mel & Cinza</div>
+        <div class="r-artist">Presa Doce</div>
+      </div>
+      <span class="release-type">Single</span>
+      <span class="release-year">2025</span>
+    </div>
+    <div class="release-row">
+      <span class="release-num">05</span>
+      <div class="release-info">
+        <div class="r-title">Andar em Grupo</div>
+        <div class="r-artist">Manada</div>
+      </div>
+      <span class="release-type">EP</span>
+      <span class="release-year">2025</span>
+    </div>
+    <div class="release-row">
+      <span class="release-num">06</span>
+      <div class="release-info">
+        <div class="r-title">Eclipse</div>
+        <div class="r-artist">Lua de Ferro</div>
+      </div>
+      <span class="release-type">Single</span>
+      <span class="release-year">2024</span>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto" id="manifesto">
+  <p class="manifesto-text reveal">
+    Não seguimos tendência. <span class="accent">Caçamos</span> o som antes que ele tenha nome —
+    e soltamos a matilha pra correr atrás.
+  </p>
+</section>
+
+<footer id="contato">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo.png" alt="Wolf Lobo Records">
+      <div>
+        <h3>WOLF LOBO RECORDS</h3>
+        <p>Gravadora independente. Demos abertas o ano inteiro — manda sua faixa, a matilha escuta tudo.</p>
+      </div>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <a href="mailto:demo@wolflobo.rec">demo@wolflobo.rec</a>
+        <a href="mailto:contato@wolflobo.rec">contato@wolflobo.rec</a>
+      </div>
+      <div class="footer-col">
+        <h4>Redes</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Spotify</a>
+        <a href="#">YouTube</a>
+      </div>
+      <div class="footer-col">
+        <h4>Selo</h4>
+        <a href="#roster">Artistas</a>
+        <a href="#releases">Lançamentos</a>
+        <a href="#manifesto">Sobre</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 WOLF LOBO RECORDS — TODOS OS DIREITOS RESERVADOS</span>
+    <span>FEITO PARA UIVAR ALTO</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
